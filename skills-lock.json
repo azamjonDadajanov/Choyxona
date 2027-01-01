@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "better-colors": {
+      "commit": "e52d6b0e8a73d7ada534e7db0130e9b2a3c4256c",
+      "computedHash": "d39783d5ae1d113949c09575ee16d3b0b3bcce91e1f8e663b4691dbeb0df3e66",
+      "skillPath": "skills/better-colors/SKILL.md",
+      "source": "jakubkrehel/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
