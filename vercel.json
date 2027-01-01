@@ -1,10 +1,23 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "cleanUrls": true,
+  "installCommand": "cd choyxona/frontend && npm ci --no-audit --no-fund",
+  "buildCommand": "cd choyxona/frontend && npm run build",
+  "outputDirectory": "choyxona/frontend/dist",
   "functions": {
-    "api/order.js": {
-      "runtime": "@vercel/node@5.1.0"
+    "api/handler.py": {
+      "memory": 1024,
+      "maxDuration": 30
     }
-  }
+  },
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/handler" },
+    { "source": "/((?!api/|assets/).*)", "destination": "/index.html" }
+  ],
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+    }
+  ]
 }

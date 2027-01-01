@@ -1,0 +1,15 @@
+.venv/
+**/node_modules/
+**/__pycache__/
+**/.pytest_cache/
+choyxona/frontend/dist/
+shots/
+choyxona/backend/db.sqlite3
+choyxona/backend/media/
+choyxona/backend/staticfiles/
+.env
+.env.*
+!.env.example
+.agents/
+.claude/
+skills-lock.json
